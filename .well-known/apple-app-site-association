@@ -1,0 +1,19 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": [
+          "NV6R97RXGM.com.androfficial.cenetta"
+        ],
+        "components": [
+          {
+            "/": "/cenetta/week/"
+          },
+          {
+            "/": "/cenetta/week"
+          }
+        ]
+      }
+    ]
+  }
+}

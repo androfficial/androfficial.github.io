@@ -1,0 +1,30 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.androfficial.cenetta",
+      "sha256_cert_fingerprints": [
+        "23:20:10:A6:26:A6:76:88:DE:BB:F3:6A:15:0D:30:DA:22:D8:20:DE:EC:52:D3:04:22:E7:D7:BC:FB:DD:F8:38"
+      ]
+    },
+    "relation_extensions": {
+      "delegate_permission/common.handle_all_urls": {
+        "dynamic_app_link_components": [
+          {
+            "/": "/cenetta/week/"
+          },
+          {
+            "/": "/cenetta/week"
+          },
+          {
+            "/": "*",
+            "exclude": true
+          }
+        ]
+      }
+    }
+  }
+]
